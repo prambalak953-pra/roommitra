@@ -1,0 +1,10 @@
+{
+  "name": "RoomMitra",
+  "description": "Find Your Perfect Student Room — A platform connecting students with verified room owners.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
